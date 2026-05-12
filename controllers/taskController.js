@@ -35,8 +35,8 @@ const getTasksList = catchAsync(async (req, res, next) => {
   if (req.query.search) {
     const search = req.query.search.toLowerCase();
     userTasks = userTasks.filter(t => 
-      t.title.toLowerCase().includes(search) || 
-      t.description.toLowerCase().includes(search)
+      (t.title && t.title.toLowerCase().includes(search)) || 
+      (t.description && t.description.toLowerCase().includes(search))
     );
   }
 

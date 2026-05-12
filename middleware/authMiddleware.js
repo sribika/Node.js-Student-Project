@@ -1,5 +1,5 @@
-// middleware/authMiddleware.js
 const jwt = require('jsonwebtoken');
+const { AppError } = require('../utils/helpers');
 
 const protect = (req, res, next) => {
   let token;
@@ -10,7 +10,7 @@ const protect = (req, res, next) => {
   }
 
   if (!token) {
-    return res.status(401).json({ error: 'Not authorized, no token' });
+    return next(new AppError('Not authorized, no token provided', 401));
   }
 
   try {
@@ -21,7 +21,7 @@ const protect = (req, res, next) => {
     req.user = decoded;
     next();
   } catch (error) {
-    res.status(401).json({ error: 'Not authorized, token failed' });
+    return next(new AppError('Not authorized, token failed', 401));
   }
 };
 

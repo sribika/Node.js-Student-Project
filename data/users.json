@@ -46,5 +46,17 @@
     "email": "test@test.com",
     "password": "$2b$10$LQ2U8yobjJGExqrO7TQw0Os8rkHuvqpL6YCsZ/i56SmHK1dVFnQS.",
     "createdAt": "2026-05-12T10:39:19.696Z"
+  },
+  {
+    "id": "e1bf3e79-e784-49f7-9890-7226d8f79a15",
+    "email": "test-1778583066336@example.com",
+    "password": "$2b$10$2pEm4hCE2F4hOt1e52nPluTBiuH6m03eYJ09/KMAjf693NtoPse2C",
+    "createdAt": "2026-05-12T10:51:06.992Z"
+  },
+  {
+    "id": "c1312a9b-888e-48ae-aa37-7553e620a649",
+    "email": "test-1778583108611@example.com",
+    "password": "$2b$10$B49e5vQTRCnsRfv54nptP.whCH.yN9DdAJNpATgkNJtuD/OzjKkse",
+    "createdAt": "2026-05-12T10:51:48.827Z"
   }
 ]

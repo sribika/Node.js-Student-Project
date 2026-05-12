@@ -24,9 +24,17 @@ const register = catchAsync(async (req, res, next) => {
   users.push(newUser);
   saveUsers(users);
 
+  // Generate JWT
+  const token = jwt.sign(
+    { id: newUser.id, email: newUser.email },
+    process.env.JWT_SECRET,
+    { expiresIn: '24h' }
+  );
+
   res.status(201).json({
     status: 'success',
     message: 'User registered successfully',
+    token,
     user: { id: newUser.id, email: newUser.email }
   });
 });

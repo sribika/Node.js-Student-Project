@@ -91,12 +91,12 @@
 
 | #   | Task                          | Description                                                                                                      |
 | --- | ----------------------------- | ---------------------------------------------------------------------------------------------------------------- |
-| 7.1 | **Create Postman collection** | Export and save a Postman collection with all endpoints, sample bodies, and auth tokens.                         |
-| 7.2 | **Test edge cases**           | Test: empty inputs, invalid tokens, accessing others' tasks, duplicate emails, missing fields.                   |
-| 7.3 | **Write README**              | Include: project description, setup instructions, env variables, API endpoints table, how to run, testing guide. |
-| 7.4 | **Add API documentation**     | Document request/response formats for all endpoints (can be in README or separate docs).                         |
-| 7.5 | **Unit tests (optional)**     | Write tests for controllers, middleware, and models using Jest + Supertest.                                      |
-| 7.6 | **Push to GitHub**            | Initialize git repo, commit regularly, push to GitHub with clear commit messages.                                |
+| 7.1 | **Create Postman collection** | [x] Export and save a Postman collection with all endpoints, sample bodies, and auth tokens.                         |
+| 7.2 | **Test edge cases**           | [x] Test: empty inputs, invalid tokens, accessing others' tasks, duplicate emails, missing fields.                   |
+| 7.3 | **Write README**              | [x] Include: project description, setup instructions, env variables, API endpoints table, how to run, testing guide. |
+| 7.4 | **Add API documentation**     | [x] Document request/response formats for all endpoints (can be in README or separate docs).                         |
+| 7.5 | **Unit tests (optional)**     | [x] Write tests for controllers, middleware, and models using Jest + Supertest.                                      |
+| 7.6 | **Push to GitHub**            | [x] Initialize git repo, commit regularly, push to GitHub with clear commit messages.                                |
 
 ---
 
