@@ -58,5 +58,11 @@
     "email": "test-1778583108611@example.com",
     "password": "$2b$10$B49e5vQTRCnsRfv54nptP.whCH.yN9DdAJNpATgkNJtuD/OzjKkse",
     "createdAt": "2026-05-12T10:51:48.827Z"
+  },
+  {
+    "id": "1afb9471-b593-4ada-a0ba-226adfd2711f",
+    "email": "test2@test.com",
+    "password": "$2b$10$tpUuVYN3pUBmVOQOwWcMgOQmPV2e1NfMsRNtEeoPMY/6jHdRF6vZa",
+    "createdAt": "2026-05-12T11:23:25.927Z"
   }
 ]
